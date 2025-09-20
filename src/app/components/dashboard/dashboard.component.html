@@ -1,0 +1,47 @@
+<header>
+  <app-navbar></app-navbar>
+</header>
+<main class="d-flex" style="height: 80vh">
+  <aside>
+    <nav>
+      <ul>
+        <li>
+          <span
+            ><i
+              class="bi bi-person-fill-gear me-2"
+              style="font-size: 2rem; color: #d5dbdb"
+            ></i
+            ><a routerLink="/profile">Editar perfil</a></span
+          >
+        </li>
+        <li>
+          <span
+            ><i
+              class="bi bi-book-fill me-2"
+              style="font-size: 2rem; color: #d5dbdb"
+            ></i
+            ><a href="#">Manual de instrucciones</a></span
+          >
+        </li>
+      </ul>
+    </nav>
+  </aside>
+  <section
+    id="contenido"
+    class="d-flex flex-column gap-3"
+    style="padding: 4rem; overflow-y: auto; width: 100%"
+  >
+    <h2>Mis estudios</h2>
+    <p>
+      Sección para revisar tu historial de estudios médicos, incluyendo análisis
+      de laboratorio y radiografías
+    </p>
+    <app-studies></app-studies>
+  </section>
+</main>
+<footer class="py-3 footer">
+  <p style="margin: 0px">
+    © 2015 LUMIER DIGITAL v1.0.0-main-c497ef5 - Todos los derechos reservados -
+    Prohibida su reproducción parcial o total
+  </p>
+</footer>

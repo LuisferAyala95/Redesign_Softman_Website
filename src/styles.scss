@@ -1,1 +1,82 @@
-/* You can add global styles to this file, and also import other style files */
+body {
+    font-family: "Roboto", "Open Sans", sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 0;
+
+     display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 600;
+  color: #222;
+}
+
+p {
+  line-height: 1.6;
+  margin-bottom: 1rem;
+}
+
+/* Links */
+a {
+  color: #2F80BE;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+.btn-primary-local {
+background-color: #2F80ED;
+color: #FFFFFF;
+border-radius: 8px;
+padding: 10px 16px;
+
+
+  &:hover {
+    background-color: darken(#2F80ED, 8%);
+    color: #FFFFFF;
+  }
+
+  &:active {
+    transform: translateY(0); // vuelve al presionar
+  }
+}
+
+.btn-tertiary-local {
+background-color: #34D399;
+color: #FFFFFF;
+border-radius: 8px;
+padding: 10px 16px;
+
+
+  &:hover {
+    background-color: darken(#34D399, 8%);
+    color: #FFFFFF;
+  }
+
+  &:active {
+    transform: translateY(0); // vuelve al presionar
+  }
+}
+
+.btn-secondary-local {
+background-color: #32B1CA;
+color: #FFFFFF;
+border-radius: 8px;
+padding: 10px 16px;
+
+
+  &:hover {
+    background-color: darken(#32B1CA, 8%);
+    color: #FFFFFF;
+  }
+
+  &:active {
+    transform: translateY(0); // vuelve al presionar
+  }
+}
+
+

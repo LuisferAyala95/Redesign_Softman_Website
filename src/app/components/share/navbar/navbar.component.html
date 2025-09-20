@@ -1,0 +1,43 @@
+<nav class="navbar header">
+  <div class="container-fluid">
+    <div class="d-flex gap-1">
+      <span
+        class="input-group-text"
+        id="visible-addon"
+        style="width: 3rem; height: 3rem; border-radius: 50px; padding: 7px"
+        ><i
+          class="bi bi-person-fill"
+          style="font-size: 2rem; color: cornflowerblue"
+        ></i
+      ></span>
+      <h1 class="greeting">Hola, Hector de Jesús Oñate Caezz</h1>
+    </div>
+    <button
+      type="button"
+      data-bs-toggle="offcanvas"
+      data-bs-target="#offcanvasDarkNavbar"
+      aria-controls="offcanvasDarkNavbar"
+      aria-label="Toggle navigation"
+      style="
+        border-radius: 50px;
+        border: none;
+        background-color: cornflowerblue;
+        padding: 2px;
+      "
+      title="Cerrar sesión"
+      (click)="exit()"
+    >
+      <span style="width: 3rem; height: 3rem; border-radius: 50px; padding: 8px"
+        ><i
+          class="bi bi-box-arrow-right"
+          style="
+            font-size: 2rem;
+            color: #ffffff;
+            font-weight: 700;
+            padding-left: 2px;
+          "
+        ></i
+      ></span>
+    </button>
+  </div>
+</nav>

@@ -1,0 +1,30 @@
+aside {
+      background: #2C5FB8;
+      padding: 1rem;
+      border-right: 1px solid #1E4A94;
+    }
+
+    aside nav ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    aside nav ul li {
+      margin: 0.5rem 0;
+    }
+
+    aside nav ul li a {
+      text-decoration: none;
+      color: #ffffff;
+      font-weight: bold;
+      font-size: 1.5rem;
+      cursor: pointer;
+    }
+
+.footer {
+    background-color: cornflowerblue;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #ffffff;
+}

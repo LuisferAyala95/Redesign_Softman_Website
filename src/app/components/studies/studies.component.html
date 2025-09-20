@@ -1,0 +1,44 @@
+<div class="input-group mb-3">
+  <span class="input-group-text" id="search-addon">
+    <i class="bi bi-search"></i>
+  </span>
+  <input
+    type="search"
+    class="form-control"
+    placeholder="Buscar..."
+    aria-label="Buscar"
+    aria-describedby="search-addon"
+    (input)="filterStudy($event)"
+  />
+</div>
+
+<div class="row row-cols-1 row-cols-sm-2 row-cols-md-4" style="gap: 2rem">
+  @for (study of studiesFiltered; track study.id) {
+  <div class="card text-center">
+    <div class="card-header">{{ study.estado }}</div>
+    <div class="card-body">
+      <h5 class="card-title" style="font-size: 1rem; margin-bottom: 1.5rem">
+        {{ study.modalidadExamen }}
+      </h5>
+      <div class="d-flex gap-2 justify-content-center">
+        <button
+          type="button"
+          class="btn btn-primary-local"
+          style="height: 60px"
+        >
+          <span><i class="bi bi-eye-fill me-2 icon"></i></span>Ver
+        </button>
+        <button type="button" class="btn btn-secondary-local bto">
+          <span><i class="bi bi-eye-fill me-2 icon"></i></span>Descargar
+        </button>
+        <button type="button" class="btn btn-tertiary-local bto">
+          <span><i class="bi bi-eye-fill me-2 icon"></i></span>Compartir
+        </button>
+      </div>
+    </div>
+    <div class="card-footer text-body-secondary">{{ study.fechaCita }}</div>
+  </div>
+  } @if (filterStudy.length === 0) {
+  <p style="color: black">No se encontraron resultados</p>
+  }
+</div>
